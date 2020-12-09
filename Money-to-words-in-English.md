@@ -1,0 +1,1 @@
+This is a placeholder - where to describe the logic to convert money to words in English
